@@ -1,0 +1,81 @@
+{
+  "formatVersion": 1,
+  "passTypeIdentifier": "pass.org.allcpr.certificate",
+  "serialNumber": "{{certificateCode}}",
+  "teamIdentifier": "33KG5HUKCP",
+  "organizationName": "AllCPR Training",
+  "description": "CPR Certification",
+  "logoText": "AllCPR | BLS Provider",
+  "backgroundColor": "rgb(142, 18, 38)",
+  "foregroundColor": "rgb(255, 248, 242)",
+  "labelColor": "rgb(255, 214, 214)",
+  "generic": {
+    "primaryFields": [
+      {
+        "key": "name",
+        "label": "STUDENT NAME",
+        "value": "{{firstName}} {{lastName}}"
+      }
+    ],
+    "secondaryFields": [
+      {
+        "key": "course",
+        "label": "CERTIFICATION",
+        "value": "{{course}}"
+      },
+      {
+        "key": "certificateId",
+        "label": "CERTIFICATE ID",
+        "value": "{{certificateCode}}"
+      }
+    ],
+    "auxiliaryFields": [
+      {
+        "key": "issued",
+        "label": "ISSUE DATE",
+        "value": "{{courseDate}}",
+        "dateStyle": "PKDateStyleMedium",
+        "timeStyle": "PKDateStyleNone",
+        "ignoresTimeZone": true
+      },
+      {
+        "key": "expires",
+        "label": "RENEWAL DUE",
+        "value": "{{renewalDate}}",
+        "dateStyle": "PKDateStyleMedium",
+        "timeStyle": "PKDateStyleNone",
+        "ignoresTimeZone": true
+      }
+    ],
+    "backFields": [
+      {
+        "key": "center",
+        "label": "Training Center",
+        "value": "AllCPR Training"
+      },
+      {
+        "key": "website",
+        "label": "Website",
+        "value": "https://allcpr.org"
+      },
+      {
+        "key": "support",
+        "label": "Support Email",
+        "value": "support@allcpr.org"
+      },
+      {
+        "key": "verify",
+        "label": "Verify",
+        "value": "{{verifyUrl}}"
+      }
+    ]
+  },
+  "barcodes": [
+    {
+      "format": "PKBarcodeFormatQR",
+      "message": "{{verifyUrl}}",
+      "altText": "{{certificateCode}}",
+      "messageEncoding": "iso-8859-1"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "pass-service",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Cloud Run service to generate Apple Wallet passes from Google Sheets data",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "NODE_ENV=development node index.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "passkit-generator": "^3.5.7",
+    "@google-cloud/storage": "^7.12.0"
+  }
+}
