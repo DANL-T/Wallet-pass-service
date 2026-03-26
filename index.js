@@ -109,10 +109,12 @@ app.post("/generate-pass", async (req, res) => {
 
     setField("backFields", "verify", verifyUrl);
 
-    if (Array.isArray(pass.barcodes) && pass.barcodes.length > 0) {
-      pass.barcodes[0].message = verifyUrl;
-      pass.barcodes[0].altText = certificateCode;
-    }
+    pass.setBarcodes({
+      format: "PKBarcodeFormatQR",
+      message: verifyUrl,
+      altText: certificateCode,
+      messageEncoding: "iso-8859-1",
+    });
 
     // Build pass buffer
     const pkpassBuffer = await pass.getAsBuffer();
